@@ -1,0 +1,59 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffe0f0;
+    text-align: center;
+    padding: 50px;
+}
+
+h1 {
+    color: #ff4d6d;
+    margin-bottom: 30px;
+}
+
+img {
+    max-width: 300px;
+    margin-bottom: 30px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+button {
+    font-size: 18px;
+    padding: 12px 30px;
+    margin: 0 10px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#btn_yes {
+    background-color: #ff4d6d;
+    color: white;
+}
+
+#btn_yes:hover {
+    background-color: #ff3355;
+    transform: scale(1.1);
+}
+
+#btn_no {
+    background-color: #ddd;
+    color: #333;
+}
+
+#btn_no:hover {
+    background-color: #bbb;
+    transform: scale(0.9);
+}
+
+#date-info {
+    margin-top: 30px;
+    font-size: 18px;
+    color: #ff4d6d;
+}
+
+#date-info p {
+    margin: 10px 0;
+}
